@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a photography session or get in touch with LensCraft Studio. Use our interactive booking wizard to secure your photoshoot date.">
+    <title>Contact & Booking | LensCraft Studio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LensCraft</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <a href="contact.html" class="btn-glow btn-sm py-2 px-4">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO HEADER -->
+    <header class="page-header">
+        <div class="container">
+            <span class="text-pink text-uppercase fw-bold letter-spacing-2">Get In Touch</span>
+            <h1 class="text-gradient">Book A Session</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Contact</li>
+                </ol>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTACT & BOOKING FORM SECTION -->
+    <section class="section-padding bg-dark-base pt-0">
+        <div class="container">
+            <div class="row g-5">
+                
+                <!-- Left Column - Contact Info & Map Mockup -->
+                <div class="col-lg-5 reveal-left">
+                    <h2 class="h3 fw-bold mb-4">Studio Headquarters</h2>
+                    <p class="text-white-50 mb-5">Have questions before booking? Stop by our physical studio or drop us a line. We reply to all inquiries within 24 hours.</p>
+                    
+                    <!-- Info Card 1 -->
+                    <div class="glass-card contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Studio Address</h4>
+                            <p>101 Creative Avenue, Suite A, New York, NY</p>
+                        </div>
+                    </div>
+
+                    <!-- Info Card 2 -->
+                    <div class="glass-card contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Phone Number</h4>
+                            <p>+1 (555) 019-2834</p>
+                        </div>
+                    </div>
+
+                    <!-- Info Card 3 -->
+                    <div class="glass-card contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Email Contacts</h4>
+                            <p>hello@lenscraftstudio.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Glowing Map Mockup -->
+                    <div class="map-container mt-4">
+                        <div class="map-overlay">
+                            <div class="map-pulse"></div>
+                            <h4 class="text-white">LensCraft Creative Studio</h4>
+                            <p class="text-white-50">101 Creative Avenue, Suite A, New York, NY</p>
+                            <a href="https://maps.google.com" target="_blank" class="btn-glow btn-sm mt-3 py-2 px-4">Open In Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Multi-Step Booking System -->
+                <div class="col-lg-7">
+                    <div class="glass-card form-glass reveal-right">
+                        
+                        <!-- Booking Step Indicator -->
+                        <div class="booking-progress">
+                            <div class="progress-line-active"></div>
+                            <div class="progress-step active">1</div>
+                            <div class="progress-step">2</div>
+                            <div class="progress-step">3</div>
+                        </div>
+
+                        <!-- Form Wrapper -->
+                        <div id="formContainer">
+                            <form id="bookingForm" novalidate>
+                                <input type="hidden" id="selectedPackage" name="package" required>
+
+                                <!-- STEP 1: CHOOSE PACKAGE -->
+                                <div class="form-step-section active">
+                                    <h3 class="h4 fw-bold mb-3 text-gradient">Step 1: Choose Your Package</h3>
+                                    <p class="text-white-50 mb-4">Select the styling package that meets your requirements.</p>
+                                    
+                                    <div class="package-selector-grid">
+                                        <div class="package-option" data-package="Solo Portrait">
+                                            <div class="package-option-title">Solo Portrait</div>
+                                            <div class="package-option-price">$199</div>
+                                        </div>
+                                        <div class="package-option" data-package="Creative Studio">
+                                            <div class="package-option-title">Creative Studio</div>
+                                            <div class="package-option-price">$399</div>
+                                        </div>
+                                        <div class="package-option" data-package="Luxury Cinema">
+                                            <div class="package-option-title">Luxury Cinema</div>
+                                            <div class="package-option-price">$999</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="text-end mt-4">
+                                        <button class="btn-glow btn-next-step" type="button">Next Step <i class="fas fa-arrow-right"></i></button>
+                                    </div>
+                                </div>
+
+                                <!-- STEP 2: CHOOSE DATE & DETAILS -->
+                                <div class="form-step-section">
+                                    <h3 class="h4 fw-bold mb-3 text-gradient">Step 2: Session Details</h3>
+                                    <p class="text-white-50 mb-4">Choose your preferred date, time slot, and scenery layout.</p>
+                                    
+                                    <div class="form-group">
+                                        <label for="shootDate" class="form-label">Preferred Shoot Date</label>
+                                        <input type="date" id="shootDate" class="form-control-glass" required min="2026-06-20">
+                                        <div class="invalid-feedback">Please select a valid future date.</div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6 form-group">
+                                            <label for="timeSlot" class="form-label">Preferred Time Slot</label>
+                                            <select id="timeSlot" class="form-control-glass" required>
+                                                <option value="" disabled selected>Select slot</option>
+                                                <option value="Morning">Morning Light (9:00 AM - 12:00 PM)</option>
+                                                <option value="Afternoon">Mid Day (12:30 PM - 3:30 PM)</option>
+                                                <option value="Golden Hour">Golden Hour Sunset (4:00 PM - 7:00 PM)</option>
+                                                <option value="Studio Night">Studio Strobe Night (7:30 PM - 10:00 PM)</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select a time slot.</div>
+                                        </div>
+                                        <div class="col-md-6 form-group">
+                                            <label for="sceneryType" class="form-label">Shoot Location Style</label>
+                                            <select id="sceneryType" class="form-control-glass" required>
+                                                <option value="" disabled selected>Select scenery</option>
+                                                <option value="Indoor Studio">Indoor Cyclorama Studio Stage</option>
+                                                <option value="Outdoor Urban">Outdoor Urban/Street Cityscape</option>
+                                                <option value="Nature Location">Natural/Landscape Park</option>
+                                                <option value="Destination Travel">Destination / Event Venue</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select a location style.</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between mt-4">
+                                        <button class="btn-glow-outline btn-prev-step" type="button"><i class="fas fa-arrow-left"></i> Back</button>
+                                        <button class="btn-glow btn-next-step" type="button">Next Step <i class="fas fa-arrow-right"></i></button>
+                                    </div>
+                                </div>
+
+                                <!-- STEP 3: CONTACT & FINALIZE -->
+                                <div class="form-step-section">
+                                    <h3 class="h4 fw-bold mb-3 text-gradient">Step 3: Contact & Vision</h3>
+                                    <p class="text-white-50 mb-4">Provide your details and describe the story you want to capture.</p>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6 form-group">
+                                            <label for="clientName" class="form-label">Full Name</label>
+                                            <input type="text" id="clientName" class="form-control-glass" placeholder="Your Name" required>
+                                            <div class="invalid-feedback">Please enter your name.</div>
+                                        </div>
+                                        <div class="col-md-6 form-group">
+                                            <label for="clientEmail" class="form-label">Email Address</label>
+                                            <input type="email" id="clientEmail" class="form-control-glass" placeholder="yourname@gmail.com" required>
+                                            <div class="invalid-feedback">Please enter a valid email.</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="clientPhone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="clientPhone" class="form-control-glass" placeholder="+1 (555) 123-4567" required>
+                                        <div class="invalid-feedback">Please enter your phone number.</div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="shootVision" class="form-label">Tell Us Your Vision (Optional)</label>
+                                        <textarea id="shootVision" class="form-control-glass" rows="4" placeholder="Describe the style, outfits, references, or mood you want to capture..."></textarea>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between mt-4">
+                                        <button class="btn-glow-outline btn-prev-step" type="button"><i class="fas fa-arrow-left"></i> Back</button>
+                                        <button class="btn-glow" type="submit">Submit Booking <i class="fas fa-paper-plane"></i></button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Success State (Hidden by default) -->
+                        <div id="successContainer" class="success-card d-none">
+                            <div class="success-icon"><i class="fas fa-calendar-check"></i></div>
+                            <h3 class="h4 fw-bold text-gradient mb-3">Booking Request Submitted!</h3>
+                            <p class="text-white-50 mb-4">
+                                Thank you, <span id="summaryClient" class="text-white fw-semibold">Client</span>. We have received your booking request for the <span id="summaryPackage" class="text-cyan fw-semibold">Package</span> on <span id="summaryDate" class="text-pink fw-semibold">Date</span>.
+                            </p>
+                            <p class="text-white-50 mb-5">
+                                A representative from LensCraft Studio will reach out to you within 24 hours to confirm your timing slot and arrange the retainer deposit.
+                            </p>
+                            <a href="gallery.html" class="btn-glow">Explore Gallery in the Meantime</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-logo">LensCraft</a>
+                    <p class="footer-text">
+                        A boutique photography and cinema studio capturing emotional, vibrant, and timeless stories around the globe.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-links-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Portfolio Gallery</a></li>
+                        <li><a href="services.html">Services & Pricing</a></li>
+                        <li><a href="about.html">About The Studio</a></li>
+                        <li><a href="contact.html">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-links-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#wedding">Wedding Shoots</a></li>
+                        <li><a href="services.html#fashion">Fashion & Editorial</a></li>
+                        <li><a href="services.html#portrait">Studio Portraits</a></li>
+                        <li><a href="services.html#event">Event Cinematography</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-links-title">Find Us</h4>
+                    <ul class="footer-links text-white-50">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt text-cyan me-2"></i> 101 Creative Avenue, Suite A, New York, NY</li>
+                        <li class="mb-2"><i class="fas fa-phone text-cyan me-2"></i> +1 (555) 019-2834</li>
+                        <li class="mb-2"><i class="fas fa-envelope text-cyan me-2"></i> hello@lenscraftstudio.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 LensCraft Studio | Royal Photography & Cinema. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core App JS -->
+    <script src="js/app.js"></script>
+    <script>
+        // Check for URL query params to pre-select packages if navigating from the services page
+        window.addEventListener('load', () => {
+            const params = new URLSearchParams(window.location.search);
+            const pkg = params.get('package');
+            if (pkg) {
+                let targetOpt = null;
+                if (pkg === 'solo') targetOpt = document.querySelector('[data-package="Solo Portrait"]');
+                else if (pkg === 'editorial') targetOpt = document.querySelector('[data-package="Creative Studio"]');
+                else if (pkg === 'wedding') targetOpt = document.querySelector('[data-package="Luxury Cinema"]');
+
+                if (targetOpt) {
+                    targetOpt.click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
